@@ -85,7 +85,7 @@ export default function Contact() {
               </h3>
 
               <p className="mt-2 text-gray-300">
-                Estou disponível para trabalhos freelance e colaborações. Fique à vontade
+                Estou disponível para vagas de desenvolvedor e projetos freelance. Fique à vontade
                 para entrar em contato comigo através dos canais abaixo.
               </p>
             </motion.div>

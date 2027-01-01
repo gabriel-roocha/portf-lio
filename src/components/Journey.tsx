@@ -61,7 +61,7 @@ export function Journey() {
       title: "NestJS do Zero com Banco de dados, Prisma, Testes, Swagger",
       institution: "Udemy",
       year: "2025",
-      link: "https://www.udemy.com/course/typescript-do-basico-ao-avancado-c-react-express/learn/lecture/30227068?start=15#overview"
+      link: ""
     },
     {
       title: "TypeScript do básico ao avançado (c/React, Express)",
@@ -243,42 +243,59 @@ export function Journey() {
                 <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-red-500/20">
                   <Award className="h-5 w-5 text-red-400" />
                 </div>
-                <h3 className="text-2xl font-bold">Certificações</h3>
+                <h3 className="text-2xl font-bold">Cursos</h3>
               </motion.div>
 
               <div className="space-y-3">
-                {certifications.map((cert, index) => (
-                  <motion.a
-                    key={index}
-                    href={cert.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    custom={index}
-                    variants={certVariants}
-                    initial="hidden"
-                    animate={isInView ? "visible" : "hidden"}
-                    whileHover={{ x: 5, scale: 1.02 }}
-                    className="group flex items-start gap-3 rounded-xl border border-red-500/20 bg-gradient-to-br from-red-900/10 to-transparent p-4 transition hover:border-red-500/40 hover:bg-red-900/20 cursor-pointer"
-                  >
-                    <motion.div
-                      animate={{ scale: [1, 1.2, 1] }}
-                      transition={{
-                        repeat: Infinity,
-                        duration: 2,
-                        delay: index * 0.2,
-                      }}
-                      className="mt-1 h-2 w-2 flex-shrink-0 rounded-full bg-red-400"
-                    />
-                    <div className="flex-1 min-w-0">
-                      <h4 className="font-semibold text-white group-hover:text-red-400 transition-colors">
-                        {cert.title}
-                      </h4>
-                      <p className="text-sm text-gray-400">
-                        {cert.institution} • {cert.year}
-                      </p>
-                    </div>
-                  </motion.a>
-                ))}
+                {certifications.map((cert, index) => {
+                  const inner = (
+                    <>
+                      <motion.div
+                        animate={{ scale: [1, 1.2, 1] }}
+                        transition={{
+                          repeat: Infinity,
+                          duration: 2,
+                          delay: index * 0.2,
+                        }}
+                        className="mt-1 h-2 w-2 flex-shrink-0 rounded-full bg-red-400"
+                      />
+                      <div className="flex-1 min-w-0">
+                        <h4 className="font-semibold text-white group-hover:text-red-400 transition-colors">
+                          {cert.title}
+                        </h4>
+                        <p className="text-sm text-gray-400">
+                          {cert.institution} • {cert.year}
+                        </p>
+                      </div>
+                    </>
+                  );
+
+                  const sharedProps = {
+                    key: index,
+                    custom: index,
+                    variants: certVariants,
+                    initial: "hidden" as const,
+                    animate: isInView ? "visible" : "hidden",
+                    whileHover: { x: 5, scale: 1.02 },
+                    className: "group flex items-start gap-3 rounded-xl border border-red-500/20 bg-gradient-to-br from-red-900/10 to-transparent p-4 transition hover:border-red-500/40 hover:bg-red-900/20",
+                  };
+
+                  return cert.link ? (
+                    <motion.a
+                      {...sharedProps}
+                      href={cert.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ cursor: "pointer" }}
+                    >
+                      {inner}
+                    </motion.a>
+                  ) : (
+                    <motion.div {...sharedProps}>
+                      {inner}
+                    </motion.div>
+                  );
+                })}
               </div>
             </div>
           </div>

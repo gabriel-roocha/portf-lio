@@ -24,7 +24,7 @@ export function Footer() {
     { icon: Github, href: "https://github.com/gabriel-roocha", label: "Github" },
     { icon: LinkedinIcon, href: "https://www.linkedin.com/in/gabriel-rocha-sarno?utm_source=share_via&utm_content=profile&utm_medium=member_ios", label: "Linkedin" },
     {
-      icon: Phone, href: "https://wa.me/5562995712980?text=Olá%20Gabriel,%20vi%20seu%20portfólio",
+      icon: Phone, href: "https://wa.me/5562995712980?text=Ol%C3%A1%20Gabriel%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.",
       target: "_blank",
       label: "Telefone"
     },

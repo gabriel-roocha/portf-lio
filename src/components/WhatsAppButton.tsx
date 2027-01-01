@@ -1,7 +1,7 @@
 "use client";
 
-const number = 62995712980;
-const message = "Oi, tudo bem? Gostaria de fazer um orçamento de projeto.";
+const number = "5562995712980";
+const message = "Olá Gabriel, vi seu portfólio e gostaria de conversar.";
 const href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 
 export function WhatsAppButton() {
