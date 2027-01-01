@@ -12,17 +12,17 @@ export function Journey() {
   const experiences = [
     {
       title: "Desenvolvedor Full Stack",
-      company: "Rosane Rocha – Psicologia Clínica (Foz do Iguaçu/PR)",
-      period: "Jul 2026 - Ago 2026",
-      description:
-        "Desenvolvi solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construí a API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementei o frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduzi auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizei o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
-    },
-    {
-      title: "Desenvolvedor Full Stack",
       company: "[8] Sistemas & Estratégia (projeto Actio) – Goiânia/GO, remoto",
       period: "Set 2025 - Atual",
       description:
         "Desenvolvo uma plataforma de cursos corporativa para web e mobile. Construo o app mobile em React Native com Expo (Expo Router) e TypeScript, a API em Node.js/NestJS com Prisma e PostgreSQL em arquitetura BFF, e contribuo no painel administrativo em Next.js. Implemento comunicação em tempo real com Socket.io e cuido da identidade visual, UI/UX e protótipos no Figma.",
+    },
+    {
+      title: "Desenvolvedor Full Stack",
+      company: "Rosane Rocha – Psicologia Clínica (Foz do Iguaçu/PR)",
+      period: "Jul 2026 - Ago 2026",
+      description:
+        "Desenvolvi solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construí a API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementei o frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduzi auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizei o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
     },
     {
       title: "Desenvolvedor Backend",
