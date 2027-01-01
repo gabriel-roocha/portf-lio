@@ -11,25 +11,11 @@ export function Journey() {
 
   const experiences = [
     {
-      title: "Desenvolvedor Frontend | Design UX/UI",
-      company: "ONG Salvar Cão – Goiânia/GO",
-      period: "Jan 2024 - Mar 2024",
+      title: "Desenvolvedor Full Stack",
+      company: "Rosane Rocha – Psicologia Clínica (Foz do Iguaçu/PR)",
+      period: "Jul 2026 - Ago 2026",
       description:
-        "Liderei o processo de design end-to-end no Figma, desde wireframes até protótipos navegáveis, aplicando metodologia UX centrada no usuário. Converti o design system em código React responsivo, reduzindo o gap entre layout e implementação. Entreguei landing page e páginas internas dentro do prazo, com foco em acessibilidade e performance web.",
-    },
-    {
-      title: "Designer UX/UI",
-      company: "TOO Company – Goiânia/GO",
-      period: "Abr 2025 - Jun 2025",
-      description:
-        "Desenhei interfaces e o design system inicial do produto no Figma.",
-    },
-    {
-      title: "Desenvolvedor Backend",
-      company: "Harpia Solutions – Goiânia/GO",
-      period: "Jul 2025 - Set 2025",
-      description:
-        "Refatorei o back-end da empresa para NestJS e desenvolvi um painel administrativo em Next.js.",
+        "Desenvolvi solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construí a API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementei o frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduzi auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizei o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
     },
     {
       title: "Desenvolvedor Full Stack",
@@ -39,11 +25,25 @@ export function Journey() {
         "Desenvolvo uma plataforma de cursos corporativa para web e mobile. Construo o app mobile em React Native com Expo (Expo Router) e TypeScript, a API em Node.js/NestJS com Prisma e PostgreSQL em arquitetura BFF, e contribuo no painel administrativo em Next.js. Implemento comunicação em tempo real com Socket.io e cuido da identidade visual, UI/UX e protótipos no Figma.",
     },
     {
-      title: "Desenvolvedor Full Stack",
-      company: "Rosane Rocha – Psicologia Clínica (Foz do Iguaçu/PR)",
-      period: "Jul 2026 - Ago 2026",
+      title: "Desenvolvedor Backend",
+      company: "Harpia Solutions – Goiânia/GO",
+      period: "Jul 2025 - Set 2025",
       description:
-        "Desenvolvi solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construí a API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementei o frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduzi auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizei o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
+        "Refatorei o back-end da empresa para NestJS e desenvolvi um painel administrativo em Next.js.",
+    },
+    {
+      title: "Designer UX/UI",
+      company: "TOO Company – Goiânia/GO",
+      period: "Abr 2025 - Jun 2025",
+      description:
+        "Desenhei interfaces e o design system inicial do produto no Figma.",
+    },
+    {
+      title: "Desenvolvedor Frontend | Design UX/UI",
+      company: "ONG Salvar Cão – Goiânia/GO",
+      period: "Jan 2024 - Mar 2024",
+      description:
+        "Liderei o processo de design end-to-end no Figma, desde wireframes até protótipos navegáveis, aplicando metodologia UX centrada no usuário. Converti o design system em código React responsivo, reduzindo o gap entre layout e implementação. Entreguei landing page e páginas internas dentro do prazo, com foco em acessibilidade e performance web.",
     },
   ];
 

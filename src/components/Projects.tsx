@@ -41,11 +41,11 @@ const projects: Project[] = [
   {
     title: "Harpia Solutions",
     category: "Backend",
-    stack: ["Node.js", "PostgreSQL", "Docker", "Git"],
-    role: "Reestruturação completa da arquitetura backend",
+    stack: ["NestJS", "Next.js", "Node.js", "PostgreSQL", "Docker", "Git"],
+    role: "Refatoração de back-end e desenvolvimento de painel admin",
     highlight: "Redução de débito técnico + documentação completa",
     description:
-      "Site institucional e sistema backend para empresa de consultoria estratégica. Reconstrução da base de dados e das APIs legadas seguindo padrões REST, com containerização via Docker para padronizar o ambiente de execução, versionamento organizado em Git e documentação técnica completa, resultando em uma base mais manutenível e mais fácil de evoluir no longo prazo.",
+      "Refatorei o back-end da empresa para NestJS e desenvolvi um painel administrativo em Next.js. Utilizei Docker para padronizar o ambiente de execução, versionamento em Git e documentação técnica completa, resultando em uma base mais manutenível.",
     images: ["/arphia.png"],
   },
 ];
