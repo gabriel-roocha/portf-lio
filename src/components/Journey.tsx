@@ -15,44 +15,44 @@ export function Journey() {
       company: "ONG Salvar Cão – Goiânia/GO",
       period: "Jan 2024 - Mar 2024",
       description:
-        "Liderou o processo de design end-to-end no Figma, desde wireframes até protótipos navegáveis, aplicando metodologia UX centrada no usuário. Converteu o design system em código React responsivo, reduzindo o gap entre layout e implementação. Entregou landing page e páginas internas dentro do prazo, com foco em acessibilidade e performance web.",
+        "Liderei o processo de design end-to-end no Figma, desde wireframes até protótipos navegáveis, aplicando metodologia UX centrada no usuário. Converti o design system em código React responsivo, reduzindo o gap entre layout e implementação. Entreguei landing page e páginas internas dentro do prazo, com foco em acessibilidade e performance web.",
     },
     {
       title: "Designer UX/UI",
       company: "TOO Company – Goiânia/GO",
-      period: "Abr 2024 - Jun 2024",
+      period: "Abr 2025 - Jun 2025",
       description:
-        "Conduziu a criação da identidade visual completa do produto, incluindo guia de estilo, componentes reutilizáveis e design responsivo para web. Definiu a arquitetura de informação e fluxos de navegação da plataforma, garantindo consistência visual e experiência intuitiva para o usuário final. Colaborou diretamente com stakeholders para alinhar entregas ao roadmap do produto.",
+        "Desenhei interfaces e o design system inicial do produto no Figma.",
     },
     {
       title: "Desenvolvedor Backend",
       company: "Harpia Solutions – Goiânia/GO",
-      period: "Jul 2024 - Set 2024",
+      period: "Jul 2025 - Set 2025",
       description:
-        "Realizou refatoração completa do banco de dados legado e redesenhou a arquitetura backend do zero, aumentando a manutenibilidade e escalabilidade do sistema. Implementou versionamento com Git, documentação técnica e padrões REST, viabilizando onboarding mais rápido de novos desenvolvedores. Reduziu débito técnico crítico e estabeleceu boas práticas de desenvolvimento para o time.",
+        "Refatorei o back-end da empresa para NestJS e desenvolvi um painel administrativo em Next.js.",
     },
     {
       title: "Desenvolvedor Full Stack",
-      company: "[8]/actio – Goiânia/GO",
-      period: "Out 2024 - Jan 2025",
+      company: "[8] Sistemas & Estratégia (projeto Actio) – Goiânia/GO, remoto",
+      period: "Set 2025 - Atual",
       description:
-        "Atuou como desenvolvedor full stack com protagonismo no backend, construindo APIs RESTful robustas e realizando integrações com o frontend React. Participou de todo o ciclo de desenvolvimento — análise de requisitos, implementação, revisão de código e deploy — em ambiente ágil com entregas iterativas. Colaborou diretamente com o time de produto para garantir qualidade técnica e aderência às funcionalidades especificadas.",
+        "Desenvolvo uma plataforma de cursos corporativa para web e mobile. Construo o app mobile em React Native com Expo (Expo Router) e TypeScript, a API em Node.js/NestJS com Prisma e PostgreSQL em arquitetura BFF, e contribuo no painel administrativo em Next.js. Implemento comunicação em tempo real com Socket.io e cuido da identidade visual, UI/UX e protótipos no Figma.",
     },
     {
       title: "Desenvolvedor Full Stack",
       company: "Rosane Rocha – Psicologia Clínica (Foz do Iguaçu/PR)",
       period: "Jul 2026 - Ago 2026",
       description:
-        "Desenvolveu solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construiu API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementou frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduziu auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizou o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
+        "Desenvolvi solo, do zero ao deploy, o site institucional e o painel administrativo de uma clínica de psicologia. Construí a API REST em NestJS com autenticação JWT, rate limiting e validação de dados. Implementei o frontend em Next.js com editor de texto rico, upload de imagens e SEO dinâmico. Conduzi auditoria de segurança completa, com sanitização de conteúdo contra XSS, e realizei o deploy em produção com domínio próprio e ambientes de banco de dados isolados.",
     },
   ];
 
   const education = [
     {
       title: "Diploma de Ensino Médio",
-      institution: "Prevest / Fractal",
-      period: "2020 - 2024",
-      description: "Concluiu o ensino médio com foco em tecnologia e desenvolvimento.",
+      institution: "Escola Fractal",
+      period: "Concluído em 2025",
+      description: "Concluí o ensino médio com foco em tecnologia e desenvolvimento.",
     },
   ];
 

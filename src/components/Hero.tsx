@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from "framer-motion";
-import { Braces, Component, Layers3, Package, Server } from "lucide-react";
+import { Braces, Component, Layers3, Package, Server, Smartphone } from "lucide-react";
 
 export default function Hero() {
 
@@ -21,6 +21,10 @@ export default function Hero() {
     {
       icon: Layers3,
       title: "NestJS",
+    },
+    {
+      icon: Smartphone,
+      title: "React Native",
     },
     {
       icon: Package,

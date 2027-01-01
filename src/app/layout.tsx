@@ -10,21 +10,25 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Gabriel Rocha | Desenvolvedor Full Stack | React, Next.js, Node.js, NestJS, TypeScript",
-  description: "Desenvolvedor Full Stack especializado em React, Next.js, Node.js e NestJS. Criação de aplicações web modernas, escaláveis e otimizadas. Portfolio com projetos em JavaScript e TypeScript.",
+  title: "Gabriel Rocha | Desenvolvedor Full Stack | React, Next.js, React Native, Node.js, NestJS",
+  description: "Desenvolvedor Full Stack especializado em React, Next.js, React Native e NestJS. Criação de aplicações web e mobile modernas, escaláveis e otimizadas. Portfolio com projetos em JavaScript e TypeScript.",
   keywords: [
     "desenvolvedor full stack",
     "React",
     "Next.js",
+    "React Native",
+    "Expo",
     "Node.js",
     "NestJS",
     "TypeScript",
     "JavaScript",
     "desenvolvedor web",
+    "desenvolvedor mobile",
     "Goiânia",
     "frontend developer",
     "backend developer",
     "PostgreSQL",
+    "Prisma",
     "Docker",
     "Figma",
     "UX/UI Designer"
@@ -110,17 +114,19 @@ export default function RootLayout({
                 "TypeScript",
                 "React",
                 "Next.js",
+                "React Native",
+                "Expo",
                 "Node.js",
                 "NestJS",
-                "Docker",
+                "Prisma",
                 "PostgreSQL",
-                "SQLite",
+                "Docker",
                 "Figma",
                 "UX/UI Design"
               ],
               "alumniOf": {
                 "@type": "EducationalOrganization",
-                "name": "Prevest / Fractal"
+                "name": "Escola Fractal"
               },
               "address": {
                 "@type": "PostalAddress",

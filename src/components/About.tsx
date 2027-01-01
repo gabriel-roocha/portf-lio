@@ -106,15 +106,15 @@ export function About() {
               className="border-l-4 border-red-500 pl-4 p-4 rounded-r-lg space-y-6"
             >
               <motion.p variants={itemVariants} className="text-lg text-gray-300 md:text-xl">
-                Sou um desenvolvedor full stack com forte base em JavaScript e TypeScript, especializado na construção de aplicações web modernas, escaláveis e orientadas a performance. Possuo experiência sólida no desenvolvimento de APIs e sistemas backend robustos utilizando Node.js e NestJS, bem como na criação de interfaces ricas e responsivas com React e Next.js.
+                Sou um desenvolvedor full stack com base em JavaScript e TypeScript, focado na construção de aplicações web e mobile modernas. Trabalho com APIs e back-end em Node.js e NestJS, interfaces web com React e Next.js, e aplicativos mobile com React Native e Expo.
               </motion.p>
 
               <motion.p variants={itemVariants} className="text-lg text-gray-300 md:text-xl">
-                Tenho amplo domínio em bancos de dados relacionais, trabalhando principalmente com PostgreSQL e SQLite, sempre aplicando boas práticas de modelagem, performance e segurança. Utilizo Docker para padronizar ambientes, otimizar fluxos de desenvolvimento e garantir maior confiabilidade em produção. Além disso, possuo conhecimento avançado em Figma, o que me permite transformar designs complexos em interfaces funcionais, mantendo fidelidade visual e excelente experiência do usuário.
+                Tenho experiência com PostgreSQL usando Prisma e conhecimento básico de SQL. Utilizo Docker para padronizar ambientes de desenvolvimento. Também trabalho com Figma, o que me permite ir do protótipo à implementação mantendo fidelidade ao design.
               </motion.p>
 
               <motion.p variants={itemVariants} className="text-lg text-gray-300 md:text-xl">
-                Minha missão é desenvolver soluções digitais eficientes, bem estruturadas e sustentáveis, conectando backend sólido, frontend moderno e design bem executado. Estou em constante evolução técnica, buscando aprimorar arquiteturas, ferramentas e práticas que elevem a qualidade dos projetos em que atuo.
+                Busco desenvolver soluções digitais bem estruturadas, conectando back-end, front-end e design. Estou em evolução técnica contínua, aprendendo novas ferramentas e práticas à medida que os projetos exigem.
               </motion.p>
             </motion.div>
           </div>

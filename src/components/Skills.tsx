@@ -21,6 +21,10 @@ export function Skills() {
       { name: "React/Next.js", level: 85 },
     ],
     [
+      { name: "React Native/Expo", level: 60 },
+      { name: "Prisma/PostgreSQL", level: 90 },
+    ],
+    [
       { name: "UX/UI", level: 90 },
       { name: "Figma", level: 95 },
     ],

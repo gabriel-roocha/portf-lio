@@ -20,11 +20,11 @@ const projects: Project[] = [
   {
     title: "Plataforma [8]/actio",
     category: "Full Stack",
-    stack: ["React", "NestJS", "TypeScript", "PostgreSQL"],
-    role: "Backend + apoio frontend em ciclo ágil completo",
-    highlight: "APIs robustas com entregas iterativas em ambiente ágil",
+    stack: ["React Native", "Expo", "Next.js", "NestJS", "TypeScript", "PostgreSQL"],
+    role: "Full stack: mobile, API e painel administrativo",
+    highlight: "Plataforma de cursos corporativos com simulação de vendas por IA",
     description:
-      "Plataforma de treinamento corporativo com cursos, recomendações por inteligência artificial e assistente virtual integrado. Atuei no desenvolvimento de APIs RESTful com NestJS, modelagem de dados em PostgreSQL e integração contínua com o frontend em React, seguindo um fluxo de entregas iterativas organizado em sprints semanais junto ao time de produto.",
+      "Plataforma de cursos corporativos para web e mobile, com módulo de simulação de conversas de vendas avaliado por inteligência artificial e assistente virtual integrado. Desenvolvo o app mobile em React Native com Expo (Expo Router) e TypeScript, a API em Node.js/NestJS com Prisma e PostgreSQL em arquitetura BFF, o painel administrativo em Next.js e comunicação em tempo real com Socket.io, em ciclo de entregas iterativas em sprints semanais.",
     images: ["/actio.png"],
   },
   {
@@ -34,8 +34,9 @@ const projects: Project[] = [
     role: "Full stack solo, do backend ao deploy em produção",
     highlight: "Site público + painel admin com autenticação segura",
     description:
-      "Site institucional para psicóloga clínica, com landing page pública (blog de artigos, catálogo de conteúdos e vitrine de livros) e painel administrativo completo para gestão do conteúdo sem dependência técnica. Inclui autenticação JWT, editor de texto rico com sanitização de HTML, upload de imagens e deploy em produção com domínio próprio.",
+      "Site institucional para psicóloga clínica, com landing page pública (blog de artigos, catálogo de conteúdos e vitrine de livros) e painel administrativo completo para gestão do conteúdo sem dependência técnica. Inclui autenticação JWT, rate limiting, proteção contra XSS, upload de imagens com Cloudinary e deploy em produção com domínio próprio.",
     images: ["/harmonicus-hero.png"],
+    link: "https://harmonicus.com.br",
   },
   {
     title: "Harpia Solutions",
